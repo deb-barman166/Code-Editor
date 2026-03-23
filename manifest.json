@@ -1,0 +1,32 @@
+{
+  "name": "CodeFlow Editor",
+  "short_name": "CodeFlow",
+  "description": "A lightweight VS Code-inspired PWA code editor — works fully offline.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "en",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New File",
+      "short_name": "New",
+      "description": "Create a new code file",
+      "url": "./index.html?action=new",
+      "icons": [{ "src": "./icon.svg", "sizes": "any" }]
+    }
+  ],
+  "categories": ["developer", "productivity", "utilities"],
+  "screenshots": [],
+  "prefer_related_applications": false
+}
