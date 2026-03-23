@@ -1,0 +1,34 @@
+name: Deploy Static Site
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1️⃣ Checkout repo
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      # 2️⃣ Setup GitHub Pages
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      # 3️⃣ Upload all files (root)
+      - name: Upload Files
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      # 4️⃣ Deploy
+      - name: Deploy
+        uses: actions/deploy-pages@v4
